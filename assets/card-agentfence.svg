@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250" role="img" aria-label="AgentFence: Inline API proxy and runtime guardrails for multi-agent LLM systems.">
+<rect width="900" height="250" rx="24" fill="#111B2E"/>
+<rect x="0.5" y="0.5" width="899" height="249" rx="24" fill="none" stroke="#1F2C44"/>
+<rect x="0" y="40" width="6" height="170" rx="3" fill="#60A5FA"/>
+<text x="48" y="78" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="46" font-weight="700" fill="#E6EDF7">AgentFence</text>
+<rect x="730" y="40" width="122" height="44" rx="22" fill="none" stroke="#60A5FA" stroke-width="2"/>
+<text x="791" y="70" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="22" fill="#60A5FA" letter-spacing="1">DESIGN</text>
+<text x="48" y="136" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" fill="#8FA0BA">Inline API proxy and runtime guardrails</text>
+<text x="48" y="176" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" fill="#8FA0BA">for multi-agent LLM systems.</text>
+<rect x="48" y="198" width="98" height="34" rx="17" fill="#0B1220" stroke="#1F2C44"/>
+<text x="97" y="221" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" fill="#A3E635">Proxy</text>
+<rect x="158.0" y="198" width="164" height="34" rx="17" fill="#0B1220" stroke="#1F2C44"/>
+<text x="240" y="221" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" fill="#A3E635">Guardrails</text>
+<rect x="334.0" y="198" width="72" height="34" rx="17" fill="#0B1220" stroke="#1F2C44"/>
+<text x="370" y="221" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" fill="#A3E635">LLM</text>
+</svg>
