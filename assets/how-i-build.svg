@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 760" width="1000" height="760" role="img" aria-label="How I build: product, agents, guardrails, data, delivery">
+<rect width="1000" height="760" rx="28" fill="#0B1220"/>
+<rect x="0.5" y="0.5" width="999" height="759" rx="28" fill="none" stroke="#1F2C44"/>
+<text x="48" y="70" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="44" font-weight="700" fill="#E6EDF7">How I build</text>
+<text x="48" y="104" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" fill="#8FA0BA">Every system, five layers, owned end to end.</text>
+<rect x="40" y="120" width="920" height="112" rx="18" fill="#111B2E" stroke="#1F2C44" stroke-width="1"/>
+<text x="68" y="185.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" fill="#A3E635" letter-spacing="1.5">PRODUCT</text>
+<rect x="330" y="148" width="89" height="56" rx="28" fill="#0B1220" stroke="#1F2C44"/>
+<text x="375" y="184" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" fill="#E6EDF7">Web</text>
+<rect x="433.24" y="148" width="134" height="56" rx="28" fill="#0B1220" stroke="#1F2C44"/>
+<text x="500" y="184" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" fill="#E6EDF7">Mobile</text>
+<rect x="581.72" y="148" width="89" height="56" rx="28" fill="#0B1220" stroke="#1F2C44"/>
+<text x="626" y="184" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" fill="#E6EDF7">API</text>
+<path d="M492.0 234 L500.0 244 L508.0 234" fill="none" stroke="#8FA0BA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="246" width="920" height="112" rx="18" fill="#111B2E" stroke="#1F2C44" stroke-width="1"/>
+<text x="68" y="311.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" fill="#A3E635" letter-spacing="1.5">AGENTS</text>
+<rect x="330" y="274" width="150" height="56" rx="28" fill="#0B1220" stroke="#1F2C44"/>
+<text x="405" y="310" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" fill="#E6EDF7">Planner</text>
+<rect x="493.56" y="274" width="210" height="56" rx="28" fill="#0B1220" stroke="#1F2C44"/>
+<text x="598" y="310" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" fill="#E6EDF7">Tools / MCP</text>
+<rect x="717.44" y="274" width="134" height="56" rx="28" fill="#0B1220" stroke="#1F2C44"/>
+<text x="785" y="310" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" fill="#E6EDF7">Memory</text>
+<path d="M492.0 360 L500.0 370 L508.0 360" fill="none" stroke="#8FA0BA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="372" width="920" height="112" rx="18" fill="#111B2E" stroke="#A3E635" stroke-width="2"/>
+<text x="68" y="437.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" fill="#A3E635" letter-spacing="1.5">GUARDRAILS</text>
+<rect x="330" y="400" width="134" height="56" rx="28" fill="#0B1220" stroke="#1F2C44"/>
+<text x="397" y="436" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" fill="#E6EDF7">Policy</text>
+<rect x="478.48" y="400" width="210" height="56" rx="28" fill="#0B1220" stroke="#1F2C44"/>
+<text x="583" y="436" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" fill="#E6EDF7">Rate limits</text>
+<rect x="702.36" y="400" width="119" height="56" rx="28" fill="#0B1220" stroke="#1F2C44"/>
+<text x="762" y="436" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" fill="#E6EDF7">Audit</text>
+<path d="M492.0 486 L500.0 496 L508.0 486" fill="none" stroke="#8FA0BA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="498" width="920" height="112" rx="18" fill="#111B2E" stroke="#1F2C44" stroke-width="1"/>
+<text x="68" y="563.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" fill="#A3E635" letter-spacing="1.5">DATA</text>
+<rect x="330" y="526" width="195" height="56" rx="28" fill="#0B1220" stroke="#1F2C44"/>
+<text x="427" y="562" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" fill="#E6EDF7">PostgreSQL</text>
+<rect x="538.8" y="526" width="150" height="56" rx="28" fill="#0B1220" stroke="#1F2C44"/>
+<text x="614" y="562" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" fill="#E6EDF7">MongoDB</text>
+<rect x="702.3599999999999" y="526" width="134" height="56" rx="28" fill="#0B1220" stroke="#1F2C44"/>
+<text x="770" y="562" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" fill="#E6EDF7">Queues</text>
+<path d="M492.0 612 L500.0 622 L508.0 612" fill="none" stroke="#8FA0BA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="624" width="920" height="112" rx="18" fill="#111B2E" stroke="#1F2C44" stroke-width="1"/>
+<text x="68" y="689.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" fill="#A3E635" letter-spacing="1.5">DELIVERY</text>
+<rect x="330" y="652" width="134" height="56" rx="28" fill="#0B1220" stroke="#1F2C44"/>
+<text x="397" y="688" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" fill="#E6EDF7">Docker</text>
+<rect x="478.48" y="652" width="119" height="56" rx="28" fill="#0B1220" stroke="#1F2C44"/>
+<text x="538" y="688" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" fill="#E6EDF7">CI/CD</text>
+<rect x="611.88" y="652" width="240" height="56" rx="28" fill="#0B1220" stroke="#1F2C44"/>
+<text x="732" y="688" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" fill="#E6EDF7">Observability</text>
+</svg>
